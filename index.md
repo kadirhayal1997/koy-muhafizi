@@ -34,7 +34,7 @@ Bu politika değişirse güncel hali bu sayfada yayınlanır ve yukarıdaki tari
 
 ## İletişim
 
-Sorularını bu sayfanın deposundaki **Issues** bölümünden iletebilirsin: <https://github.com/kadirhayal1997/koy-muhafizi/issues>
+Sorularını e-postayla iletebilirsin: **koymuhafizi@gmail.com**. İstersen bu sayfanın deposundaki **Issues** bölümünü de kullanabilirsin: <https://github.com/kadirhayal1997/koy-muhafizi/issues>
 
 ---
 
@@ -54,4 +54,4 @@ This privacy policy applies to the Android game **Köy Muhafızı: Zombi Gecesi*
 
 **Changes.** If this policy changes, the updated version will be published on this page with a new date.
 
-**Contact.** You can reach us through the Issues section of this page's repository: <https://github.com/kadirhayal1997/koy-muhafizi/issues>
+**Contact.** Email: **koymuhafizi@gmail.com**. You can also use the Issues section of this page's repository: <https://github.com/kadirhayal1997/koy-muhafizi/issues>
